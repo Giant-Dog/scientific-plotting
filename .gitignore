@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+build/
+private/
+*.fc32
+*.sc16
+*.npz
+*.docx
+*.vsdx
